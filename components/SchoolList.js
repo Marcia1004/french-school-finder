@@ -1,15 +1,21 @@
-import styles from '../styles/SchoolList.module.css';
-import SchoolCard from './SchoolCard';
+/* components/Schoollist.js */
+"use client";
+import SchoolCard from "./SchoolCard";
 
 export default function SchoolList({ schools }) {
   if (!schools || schools.length === 0) {
-    return <p>No schools found.</p>;
+    return <p style={{ color: "#9aa4ad" }}>No schools found.</p>;
   }
   return (
-    <div className={styles.grid}>
-      {schools.map((s) => (
-        <SchoolCard key={s.id} school={s} />
+    <div className="cards">
+      {schools.map((s, i) => (
+        <div key={s.id} style={{ animationDelay: `${i * 90}ms` }}>
+          <SchoolCard school={s} />
+        </div>
       ))}
     </div>
   );
 }
+
+
+

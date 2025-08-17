@@ -1,5 +1,8 @@
-import styles from '../styles/Footer.module.css';
-
+/* components/Footer.js */
 export default function Footer() {
-  return <footer className={styles.footer}>© {new Date().getFullYear()} French School Finder</footer>;
+  return (
+    <footer className="footer">
+      © {new Date().getFullYear()} French School Finder · EduConnect
+    </footer>
+  );
 }

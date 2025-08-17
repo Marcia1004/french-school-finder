@@ -1,0 +1,789 @@
+{
+    "schools": [
+      {
+        "id": 1,
+        "name": "Toronto French Institute",
+        "shortName": "TFI",
+        "city": "Toronto",
+        "province": "Ontario",
+        "address": {
+          "street": "100 King St W",
+          "city": "Toronto",
+          "province": "ON",
+          "postalCode": "M5X 1A9",
+          "country": "Canada"
+        },
+        "coordinates": {
+          "latitude": 43.6476,
+          "longitude": -79.3832
+        },
+        "contact": {
+          "phone": "+1 (416) 555-0123",
+          "email": "info@torontofrench.ca",
+          "website": "https://www.torontofrench.ca",
+          "socialMedia": {
+            "facebook": "TorontoFrenchInstitute",
+            "instagram": "@tfi_toronto",
+            "twitter": "@TFI_Toronto"
+          }
+        },
+        "images": {
+          "main": "https://images.unsplash.com/photo-1673937223884-7381eed0c8c1?q=80&w=2666&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+          "gallery": [
+            "https://images.unsplash.com/photo-1497486751825-1233686d5d80?w=400&h=300",
+            "https://images.unsplash.com/photo-1524178232363-1fb2b075b655?w=400&h=300",
+            "https://images.unsplash.com/photo-1509062522246-3755977927d7?w=400&h=300"
+          ],
+          "logo": "https://images.unsplash.com/photo-1599305445671-ac291c95aaa9?w=200&h=200"
+        },
+        "rating": {
+          "overall": 4.6,
+          "totalReviews": 347,
+          "breakdown": {
+            "teaching": 4.7,
+            "facilities": 4.5,
+            "value": 4.4,
+            "support": 4.8
+          }
+        },
+        "courses": [
+          {
+            "name": "Beginner French",
+            "level": "A1-A2",
+            "duration": "12 weeks",
+            "schedule": "Mon/Wed 7:00-9:00 PM",
+            "price": 695,
+            "currency": "CAD"
+          },
+          {
+            "name": "DELF Preparation",
+            "level": "B1-B2",
+            "duration": "8 weeks",
+            "schedule": "Sat 9:00 AM-12:00 PM",
+            "price": 850,
+            "currency": "CAD"
+          },
+          {
+            "name": "Business French",
+            "level": "B2-C1",
+            "duration": "10 weeks",
+            "schedule": "Tue/Thu 6:30-8:30 PM",
+            "price": 950,
+            "currency": "CAD"
+          }
+        ],
+        "programs": [
+          "Group Classes",
+          "Private Tutoring",
+          "Online Learning",
+          "Corporate Training",
+          "Exam Preparation"
+        ],
+        "facilities": [
+          "Modern Classrooms",
+          "Language Lab",
+          "Library",
+          "Student Lounge",
+          "Free WiFi",
+          "Parking Available"
+        ],
+        "certifications": ["DELF", "DALF", "TCF"],
+        "teacherInfo": {
+          "totalTeachers": 15,
+          "nativeSpeakers": 12,
+          "averageExperience": 8,
+          "qualifications": ["Master's in French", "Teaching Certification", "TESOL"]
+        },
+        "studentInfo": {
+          "classSize": {
+            "min": 6,
+            "max": 12,
+            "average": 8
+          },
+          "ageRange": "16-65",
+          "nationalityMix": ["Canadian", "International Students", "Business Professionals"]
+        },
+        "schedule": {
+          "weekdays": "9:00 AM - 9:00 PM",
+          "saturdays": "9:00 AM - 5:00 PM",
+          "sundays": "Closed"
+        },
+        "specialFeatures": [
+          "Cultural Events",
+          "Conversation Clubs",
+          "Study Abroad Programs",
+          "Job Placement Assistance"
+        ],
+        "testimonials": [
+          {
+            "student": "Sarah M.",
+            "rating": 5,
+            "comment": "Excellent teachers and great atmosphere. Improved my French significantly!",
+            "course": "Intermediate French"
+          }
+        ],
+        "established": 1998,
+        "accreditation": "Languages Canada",
+        "nextIntakeDate": "2025-09-15"
+      },
+      {
+        "id": 2,
+        "name": "Montréal Language Center",
+        "shortName": "MLC",
+        "city": "Montréal",
+        "province": "Quebec",
+        "address": {
+          "street": "200 Rue Sainte-Catherine E",
+          "city": "Montréal",
+          "province": "QC",
+          "postalCode": "H2X 1L7",
+          "country": "Canada"
+        },
+        "coordinates": {
+          "latitude": 45.5152,
+          "longitude": -73.5795
+        },
+        "contact": {
+          "phone": "+1 (514) 555-0456",
+          "email": "contact@mlc-montreal.ca",
+          "website": "https://www.mlc-montreal.ca",
+          "socialMedia": {
+            "facebook": "MontrealLanguageCenter",
+            "instagram": "@mlc_montreal",
+            "twitter": "@MLC_Montreal"
+          }
+        },
+        "images": {
+          "main": "https://images.unsplash.com/photo-1509062522246-3755977927d7?q=80&w=1532&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+          "gallery": [
+            "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=400&h=300",
+            "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=400&h=300",
+            "https://images.unsplash.com/photo-1581726690015-c9861c2d3495?w=400&h=300"
+          ],
+          "logo": "https://images.unsplash.com/photo-1551836022-d5d88e9218df?w=200&h=200"
+        },
+        "rating": {
+          "overall": 4.4,
+          "totalReviews": 298,
+          "breakdown": {
+            "teaching": 4.5,
+            "facilities": 4.3,
+            "value": 4.6,
+            "support": 4.2
+          }
+        },
+        "courses": [
+          {
+            "name": "French Conversation",
+            "level": "B1-C1",
+            "duration": "10 weeks",
+            "schedule": "Tue/Thu 7:00-8:30 PM",
+            "price": 525,
+            "currency": "CAD"
+          },
+          {
+            "name": "Intermediate French",
+            "level": "B1-B2",
+            "duration": "16 weeks",
+            "schedule": "Mon/Wed/Fri 10:00-11:30 AM",
+            "price": 1250,
+            "currency": "CAD"
+          },
+          {
+            "name": "Quebec French Immersion",
+            "level": "A2-C1",
+            "duration": "4 weeks",
+            "schedule": "Mon-Fri 9:00 AM-3:00 PM",
+            "price": 1800,
+            "currency": "CAD"
+          }
+        ],
+        "programs": [
+          "Immersion Programs",
+          "Evening Classes",
+          "Weekend Workshops",
+          "Cultural Integration",
+          "Quebec French Specialization"
+        ],
+        "facilities": [
+          "Interactive Whiteboards",
+          "Multimedia Center",
+          "Student Café",
+          "Computer Lab",
+          "Outdoor Terrace",
+          "Metro Access"
+        ],
+        "certifications": ["TEF", "TCFQ", "DELF"],
+        "teacherInfo": {
+          "totalTeachers": 18,
+          "nativeSpeakers": 16,
+          "averageExperience": 10,
+          "qualifications": ["Quebec Teaching License", "University Degree", "ESL Certification"]
+        },
+        "studentInfo": {
+          "classSize": {
+            "min": 8,
+            "max": 15,
+            "average": 11
+          },
+          "ageRange": "18-55",
+          "nationalityMix": ["New Immigrants", "Students", "Working Professionals"]
+        },
+        "schedule": {
+          "weekdays": "8:00 AM - 10:00 PM",
+          "saturdays": "9:00 AM - 4:00 PM",
+          "sundays": "10:00 AM - 2:00 PM"
+        },
+        "specialFeatures": [
+          "Montreal City Tours",
+          "Quebec Culture Workshops",
+          "Pronunciation Clinic",
+          "Job Search Support"
+        ],
+        "testimonials": [
+          {
+            "student": "Ahmed K.",
+            "rating": 4,
+            "comment": "Great for understanding Quebec French culture and accent!",
+            "course": "Quebec French Immersion"
+          }
+        ],
+        "established": 2003,
+        "accreditation": "CAPLS",
+        "nextIntakeDate": "2025-09-08"
+      },
+      {
+        "id": 3,
+        "name": "Vancouver French Academy",
+        "shortName": "VFA",
+        "city": "Vancouver",
+        "province": "British Columbia",
+        "address": {
+          "street": "300 Granville St",
+          "city": "Vancouver",
+          "province": "BC",
+          "postalCode": "V6C 3P3",
+          "country": "Canada"
+        },
+        "coordinates": {
+          "latitude": 49.2827,
+          "longitude": -123.1207
+        },
+        "contact": {
+          "phone": "+1 (604) 555-0789",
+          "email": "hello@vancouverfrench.ca",
+          "website": "https://www.vancouverfrench.ca",
+          "socialMedia": {
+            "facebook": "VancouverFrenchAcademy",
+            "instagram": "@vfa_vancouver",
+            "twitter": "@VFA_Vancouver"
+          }
+        },
+        "images": {
+          "main": "https://images.unsplash.com/photo-1562774053-701939374585?w=800&h=600",
+          "gallery": [
+            "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?w=400&h=300",
+            "https://images.unsplash.com/photo-1568992687947-868a62a9f521?w=400&h=300",
+            "https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=400&h=300"
+          ],
+          "logo": "https://images.unsplash.com/photo-1573804633927-bfcbcd909acd?w=200&h=200"
+        },
+        "rating": {
+          "overall": 4.5,
+          "totalReviews": 412,
+          "breakdown": {
+            "teaching": 4.6,
+            "facilities": 4.7,
+            "value": 4.3,
+            "support": 4.4
+          }
+        },
+        "courses": [
+          {
+            "name": "Beginner French",
+            "level": "A1",
+            "duration": "14 weeks",
+            "schedule": "Sat/Sun 10:00 AM-12:00 PM",
+            "price": 875,
+            "currency": "CAD"
+          },
+          {
+            "name": "Advanced French",
+            "level": "C1-C2",
+            "duration": "12 weeks",
+            "schedule": "Wed 6:00-9:00 PM",
+            "price": 1150,
+            "currency": "CAD"
+          },
+          {
+            "name": "French for Travel",
+            "level": "A1-A2",
+            "duration": "6 weeks",
+            "schedule": "Thu 7:00-8:30 PM",
+            "price": 450,
+            "currency": "CAD"
+          }
+        ],
+        "programs": [
+          "Beginner to Advanced",
+          "Travel French",
+          "Business French",
+          "Private Lessons",
+          "Online Hybrid"
+        ],
+        "facilities": [
+          "Ocean View Classrooms",
+          "Digital Learning Lab",
+          "French Library",
+          "Student Kitchen",
+          "Rooftop Garden",
+          "Bike Storage"
+        ],
+        "certifications": ["DELF", "DALF", "DFP"],
+        "teacherInfo": {
+          "totalTeachers": 12,
+          "nativeSpeakers": 9,
+          "averageExperience": 7,
+          "qualifications": ["French Literature Degree", "Language Teaching Certificate", "CELTA"]
+        },
+        "studentInfo": {
+          "classSize": {
+            "min": 5,
+            "max": 10,
+            "average": 7
+          },
+          "ageRange": "22-60",
+          "nationalityMix": ["Tech Professionals", "University Students", "Retirees"]
+        },
+        "schedule": {
+          "weekdays": "9:00 AM - 8:00 PM",
+          "saturdays": "9:00 AM - 6:00 PM",
+          "sundays": "10:00 AM - 4:00 PM"
+        },
+        "specialFeatures": [
+          "French Film Club",
+          "Cooking Classes in French",
+          "Mountain Hiking Groups",
+          "Wine Tasting Events"
+        ],
+        "testimonials": [
+          {
+            "student": "Lisa W.",
+            "rating": 5,
+            "comment": "Beautiful location and amazing teachers. Love the small class sizes!",
+            "course": "Advanced French"
+          }
+        ],
+        "established": 2010,
+        "accreditation": "Languages Canada",
+        "nextIntakeDate": "2025-09-22"
+      },
+      {
+        "id": 4,
+        "name": "Ottawa École Française",
+        "shortName": "OEF",
+        "city": "Ottawa",
+        "province": "Ontario",
+        "address": {
+          "street": "400 Sussex Dr",
+          "city": "Ottawa",
+          "province": "ON",
+          "postalCode": "K1N 1G8",
+          "country": "Canada"
+        },
+        "coordinates": {
+          "latitude": 45.4215,
+          "longitude": -75.6972
+        },
+        "contact": {
+          "phone": "+1 (613) 555-0321",
+          "email": "info@ottawaecole.ca",
+          "website": "https://www.ottawaecole.ca",
+          "socialMedia": {
+            "facebook": "OttawaEcoleFrancaise",
+            "instagram": "@oef_ottawa",
+            "twitter": "@OEF_Ottawa"
+          }
+        },
+        "images": {
+          "main": "https://images.unsplash.com/photo-1580582932707-520aed937b7b?w=800&h=600",
+          "gallery": [
+            "https://images.unsplash.com/photo-1577896851231-70ef18881754?w=400&h=300",
+            "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=300",
+            "https://images.unsplash.com/photo-1541339907198-e08756dedf3f?w=400&h=300"
+          ],
+          "logo": "https://images.unsplash.com/photo-1579952363873-27d3bfad9c0d?w=200&h=200"
+        },
+        "rating": {
+          "overall": 4.2,
+          "totalReviews": 256,
+          "breakdown": {
+            "teaching": 4.4,
+            "facilities": 4.0,
+            "value": 4.5,
+            "support": 4.1
+          }
+        },
+        "courses": [
+          {
+            "name": "Government French Exam Prep",
+            "level": "B2-C1",
+            "duration": "8 weeks",
+            "schedule": "Mon/Wed 6:00-8:00 PM",
+            "price": 750,
+            "currency": "CAD"
+          },
+          {
+            "name": "Small Group French",
+            "level": "A2-B1",
+            "duration": "12 weeks",
+            "schedule": "Tue/Thu 7:00-8:30 PM",
+            "price": 650,
+            "currency": "CAD"
+          },
+          {
+            "name": "Intensive Weekend French",
+            "level": "B1-B2",
+            "duration": "6 weeks",
+            "schedule": "Sat 9:00 AM-4:00 PM",
+            "price": 950,
+            "currency": "CAD"
+          }
+        ],
+        "programs": [
+          "Government Exam Prep",
+          "Small Group Classes",
+          "Intensive Programs",
+          "Corporate Training",
+          "Immigration Support"
+        ],
+        "facilities": [
+          "Historic Building",
+          "Modern Audio-Visual Equipment",
+          "Study Rooms",
+          "Computer Access",
+          "Parking",
+          "Transit Accessible"
+        ],
+        "certifications": ["Public Service French Tests", "DELF", "TEF Canada"],
+        "teacherInfo": {
+          "totalTeachers": 10,
+          "nativeSpeakers": 8,
+          "averageExperience": 12,
+          "qualifications": ["Government Certified", "University Degree", "Adult Education Certificate"]
+        },
+        "studentInfo": {
+          "classSize": {
+            "min": 4,
+            "max": 8,
+            "average": 6
+          },
+          "ageRange": "25-50",
+          "nationalityMix": ["Government Employees", "New Canadians", "Business Professionals"]
+        },
+        "schedule": {
+          "weekdays": "8:30 AM - 9:00 PM",
+          "saturdays": "9:00 AM - 5:00 PM",
+          "sundays": "Closed"
+        },
+        "specialFeatures": [
+          "Government Sector Focus",
+          "Immigration Counseling",
+          "Workplace French",
+          "Bilingual Career Support"
+        ],
+        "testimonials": [
+          {
+            "student": "Michael R.",
+            "rating": 4,
+            "comment": "Perfect for government workers. Passed my SLE exams!",
+            "course": "Government French Exam Prep"
+          }
+        ],
+        "established": 1995,
+        "accreditation": "Public Service Commission",
+        "nextIntakeDate": "2025-09-15"
+      },
+      {
+        "id": 5,
+        "name": "Calgary Francophone Hub",
+        "shortName": "CFH",
+        "city": "Calgary",
+        "province": "Alberta",
+        "address": {
+          "street": "500 8 Ave SW",
+          "city": "Calgary",
+          "province": "AB",
+          "postalCode": "T2P 1G3",
+          "country": "Canada"
+        },
+        "coordinates": {
+          "latitude": 51.0447,
+          "longitude": -114.0719
+        },
+        "contact": {
+          "phone": "+1 (403) 555-0654",
+          "email": "bonjour@calgaryfranco.ca",
+          "website": "https://www.calgaryfranco.ca",
+          "socialMedia": {
+            "facebook": "CalgaryFrancophoneHub",
+            "instagram": "@cfh_calgary",
+            "twitter": "@CFH_Calgary"
+          }
+        },
+        "images": {
+          "main": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=800&h=600",
+          "gallery": [
+            "https://images.unsplash.com/photo-1497486751825-1233686d5d80?w=400&h=300",
+            "https://images.unsplash.com/photo-1524178232363-1fb2b075b655?w=400&h=300",
+            "https://images.unsplash.com/photo-1590402494682-cd3fb53b1f70?w=400&h=300"
+          ],
+          "logo": "https://images.unsplash.com/photo-1580267120672-b1104a0ca8b9?w=200&h=200"
+        },
+        "rating": {
+          "overall": 4.1,
+          "totalReviews": 189,
+          "breakdown": {
+            "teaching": 4.2,
+            "facilities": 4.0,
+            "value": 4.3,
+            "support": 3.9
+          }
+        },
+        "courses": [
+          {
+            "name": "Hybrid French Learning",
+            "level": "A1-B2",
+            "duration": "16 weeks",
+            "schedule": "Flexible Online + In-Person",
+            "price": 795,
+            "currency": "CAD"
+          },
+          {
+            "name": "Flexible Evening French",
+            "level": "A2-B1",
+            "duration": "20 weeks",
+            "schedule": "Mon/Wed 7:30-9:00 PM",
+            "price": 675,
+            "currency": "CAD"
+          },
+          {
+            "name": "Family French Classes",
+            "level": "A1-A2",
+            "duration": "12 weeks",
+            "schedule": "Sat 10:00 AM-12:00 PM",
+            "price": 550,
+            "currency": "CAD"
+          }
+        ],
+        "programs": [
+          "Hybrid Learning",
+          "Flexible Schedule",
+          "Family Programs",
+          "Community Integration",
+          "Cultural Events"
+        ],
+        "facilities": [
+          "Multi-Purpose Rooms",
+          "Children's Play Area",
+          "Community Kitchen",
+          "Event Space",
+          "Free Parking",
+          "Accessibility Features"
+        ],
+        "certifications": ["TEF Canada", "DELF Prim"],
+        "teacherInfo": {
+          "totalTeachers": 8,
+          "nativeSpeakers": 6,
+          "averageExperience": 6,
+          "qualifications": ["Community Teaching Certificate", "French Degree", "Family Education Training"]
+        },
+        "studentInfo": {
+          "classSize": {
+            "min": 6,
+            "max": 14,
+            "average": 10
+          },
+          "ageRange": "All ages",
+          "nationalityMix": ["Families", "Young Professionals", "Francophone Community"]
+        },
+        "schedule": {
+          "weekdays": "9:00 AM - 9:30 PM",
+          "saturdays": "9:00 AM - 6:00 PM",
+          "sundays": "10:00 AM - 3:00 PM"
+        },
+        "specialFeatures": [
+          "Community Events",
+          "Family-Friendly Environment",
+          "Cultural Festivals",
+          "French Playgroups"
+        ],
+        "testimonials": [
+          {
+            "student": "Jennifer C.",
+            "rating": 4,
+            "comment": "Great community feel. Perfect for learning with my kids!",
+            "course": "Family French Classes"
+          }
+        ],
+        "established": 2012,
+        "accreditation": "ACFA Alberta",
+        "nextIntakeDate": "2025-09-29"
+      },
+      {
+        "id": 6,
+        "name": "Québec City Institut Linguistique",
+        "shortName": "QCIL",
+        "city": "Québec City",
+        "province": "Quebec",
+        "address": {
+          "street": "600 Rue Saint-Jean",
+          "city": "Québec",
+          "province": "QC",
+          "postalCode": "G1R 1P5",
+          "country": "Canada"
+        },
+        "coordinates": {
+          "latitude": 46.8139,
+          "longitude": -71.2080
+        },
+        "contact": {
+          "phone": "+1 (418) 555-0987",
+          "email": "accueil@qcil.ca",
+          "website": "https://www.qcil.ca",
+          "socialMedia": {
+            "facebook": "QuebecCityInstitutLinguistique",
+            "instagram": "@qcil_quebec",
+            "twitter": "@QCIL_Quebec"
+          }
+        },
+        "images": {
+          "main": "https://images.unsplash.com/photo-1581833971358-2c8b550f87b3?w=800&h=600",
+          "gallery": [
+            "https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?w=400&h=300",
+            "https://images.unsplash.com/photo-1525921429624-479b6a26d84d?w=400&h=300",
+            "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=400&h=300"
+          ],
+          "logo": "https://images.unsplash.com/photo-1580279647210-9ddc8e3b0f7f?w=200&h=200"
+        },
+        "rating": {
+          "overall": 4.3,
+          "totalReviews": 324,
+          "breakdown": {
+            "teaching": 4.5,
+            "facilities": 4.1,
+            "value": 4.4,
+            "support": 4.2
+          }
+        },
+        "courses": [
+          {
+            "name": "French Heritage Program",
+            "level": "A1-C2",
+            "duration": "24 weeks",
+            "schedule": "Tue/Thu 6:00-8:00 PM",
+            "price": 1350,
+            "currency": "CAD"
+          },
+          {
+            "name": "Beginner Quebec French",
+            "level": "A1",
+            "duration": "16 weeks",
+            "schedule": "Mon/Wed/Fri 10:00-11:30 AM",
+            "price": 950,
+            "currency": "CAD"
+          },
+          {
+            "name": "French Immersion Retreat",
+            "level": "B1-C1",
+            "duration": "2 weeks",
+            "schedule": "Mon-Fri 9:00 AM-4:00 PM",
+            "price": 1200,
+            "currency": "CAD"
+          }
+        ],
+        "programs": [
+          "Heritage Programs",
+          "Immersion Experiences",
+          "Cultural Integration",
+          "Historical French",
+          "Quebec Literature"
+        ],
+        "facilities": [
+          "Historic Building",
+          "Traditional Classrooms",
+          "French Cultural Library",
+          "Heritage Museum",
+          "Courtyard Garden",
+          "Old Quebec Location"
+        ],
+        "certifications": ["TCFQ", "DELF", "Heritage Certificate"],
+        "teacherInfo": {
+          "totalTeachers": 14,
+          "nativeSpeakers": 14,
+          "averageExperience": 15,
+          "qualifications": ["Quebec Literature Degree", "Cultural Heritage Specialist", "Language Preservation Expert"]
+        },
+        "studentInfo": {
+          "classSize": {
+            "min": 8,
+            "max": 12,
+            "average": 10
+          },
+          "ageRange": "16-70",
+          "nationalityMix": ["Heritage Learners", "Tourists", "History Enthusiasts"]
+        },
+        "schedule": {
+          "weekdays": "9:00 AM - 8:00 PM",
+          "saturdays": "10:00 AM - 4:00 PM",
+          "sundays": "12:00 PM - 4:00 PM"
+        },
+        "specialFeatures": [
+          "Old Quebec Walking Tours",
+          "Traditional Music Sessions",
+          "Historical Reenactments",
+          "Quebec History Classes"
+        ],
+        "testimonials": [
+          {
+            "student": "Robert D.",
+            "rating": 5,
+            "comment": "Incredible historical immersion. Learned so much about Quebec culture!",
+            "course": "French Heritage Program"
+          }
+        ],
+        "established": 1987,
+        "accreditation": "Ministère de l'Éducation du Québec",
+        "nextIntakeDate": "2025-09-08"
+      }
+    ],
+    "metadata": {
+      "totalSchools": 6,
+      "lastUpdated": "2025-08-17",
+      "version": "1.0",
+      "currency": "CAD",
+      "dataSource": "Comprehensive French Language Schools Database Canada"
+    },
+    "categories": {
+      "levels": ["A1", "A2", "B1", "B2", "C1", "C2"],
+      "certifications": ["DELF", "DALF", "TCF", "TCFQ", "TEF", "DFP"],
+      "programTypes": [
+        "Group Classes",
+        "Private Tutoring",
+        "Online Learning",
+        "Hybrid Programs",
+        "Immersion Programs",
+        "Corporate Training",
+        "Exam Preparation",
+        "Family Programs"
+      ],
+      "specializations": [
+        "Business French",
+        "Quebec French",
+        "Government French",
+        "Travel French",
+        "Heritage French",
+        "Cultural Integration"
+      ]
+    }
+  }

@@ -1,36 +1,42 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+📘 EduConnect – French School Finder
 
-## Getting Started
+EduConnect is a simple and elegant web application built with Next.js. It allows users to explore and compare French schools in Canada (Toronto, Montréal, and other locations). The project demonstrates clean UI design with animations, reusable components, and clear navigation.
 
-First, run the development server:
+🚀 Features
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+Modern, elegant design with CSS animations.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+School listing with card-based layout.
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+Simple navigation between Home, About, and Contact pages.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Clean and reusable component structure.
 
-## Learn More
+📂 Project Structure
+Components
 
-To learn more about Next.js, take a look at the following resources:
+Navbar.js → Displays the top navigation menu (EduConnect logo + links).
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Footer.js → Shows the footer with copyright.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+SchoolCard.js → Reusable card component to display school details.
 
-## Deploy on Vercel
+SchoolList.js → Displays all schools using SchoolCard.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Pages (Routes)
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+/ (Home) → Landing page with hero section + available schools.
+
+/about → Describes EduConnect’s mission (helping users find the best French schools in Canada).
+
+/contact → Provides contact form/details for support or inquiries.
+
+🛠️ State Management
+
+This project uses React state (useState) minimally for managing:
+
+Future functionality like filtering schools, form handling, or dynamic content updates.
+
+Currently, the data (schools) is hardcoded inside SchoolList.js for simplicity.
+
+✨ Built with passion for simplicity and elegance.

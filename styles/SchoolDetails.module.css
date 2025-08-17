@@ -1,0 +1,491 @@
+/* SchoolDetails.module.css */
+
+.loading {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 50vh;
+    font-size: 18px;
+    color: var(--muted);
+  }
+  
+  .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 24px 64px;
+  }
+  
+  .backNav {
+    margin: 24px 0;
+  }
+  
+  .backLink {
+    color: var(--emerald-500);
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.2s ease;
+  }
+  
+  .backLink:hover {
+    color: var(--emerald-600);
+  }
+  
+  /* Hero Section */
+  .hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 48px;
+    margin-bottom: 48px;
+    padding: 32px;
+    background: linear-gradient(180deg, rgba(255,255,255,.04), rgba(255,255,255,.02));
+    border: 1px solid rgba(255,255,255,.08);
+    border-radius: 20px;
+  }
+  
+  @media (max-width: 768px) {
+    .hero {
+      grid-template-columns: 1fr;
+      gap: 32px;
+      padding: 24px;
+    }
+  }
+  
+  .imageGallery {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  
+  .mainImage {
+    position: relative;
+    border-radius: 16px;
+    overflow: hidden;
+  }
+  
+  .heroImage {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+  }
+  
+  .ratingBadge {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    background: rgba(16,185,129,.9);
+    color: white;
+    padding: 8px 12px;
+    border-radius: 999px;
+    font-size: 14px;
+    font-weight: 600;
+    backdrop-filter: blur(10px);
+  }
+  
+  .thumbnails {
+    display: flex;
+    gap: 8px;
+    overflow-x: auto;
+    padding-bottom: 4px;
+  }
+  
+  .thumbnail {
+    flex: 0 0 80px;
+    height: 60px;
+    border: 2px solid transparent;
+    border-radius: 8px;
+    overflow: hidden;
+    cursor: pointer;
+    background: none;
+    transition: border-color 0.2s ease, transform 0.2s ease;
+  }
+  
+  .thumbnail img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  
+  .thumbnail:hover {
+    transform: scale(1.05);
+  }
+  
+  .thumbnailActive {
+    border-color: var(--emerald-500);
+  }
+  
+  .heroContent {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+  }
+  
+  .schoolHeader {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+  
+  .titleSection {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  
+  .schoolName {
+    font-size: clamp(28px, 4vw, 36px);
+    font-weight: 800;
+    margin: 0;
+    background: linear-gradient(90deg, #e7edf2, #bdebdc 60%, #d6fff3 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    line-height: 1.2;
+  }
+  
+  .shortName {
+    color: var(--muted);
+    font-size: 16px;
+    margin: 0;
+  }
+  
+  .location {
+    color: var(--emerald-500);
+    font-size: 16px;
+    font-weight: 500;
+  }
+  
+  .established {
+    color: var(--muted);
+    font-size: 14px;
+  }
+  
+  .actionButtons {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  
+  .favoriteBtn, .websiteBtn {
+    padding: 12px 20px;
+    border-radius: 12px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.2s ease;
+    cursor: pointer;
+    border: none;
+    font-size: 14px;
+  }
+  
+  .favoriteBtn {
+    background: rgba(255, 255, 255, 0.1);
+    color: var(--text);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+  }
+  
+  .favoriteActive {
+    background: rgba(16,185,129,.2);
+    border-color: rgba(16,185,129,.5);
+    color: var(--emerald-500);
+  }
+  
+  .websiteBtn {
+    background: linear-gradient(180deg, #67f2c3, #39d3a0);
+    color: #0c1511;
+  }
+  
+  .favoriteBtn:hover, .websiteBtn:hover {
+    transform: translateY(-2px);
+  }
+  
+  .quickStats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+  }
+  
+  @media (max-width: 640px) {
+    .quickStats {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+  
+  .stat {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 16px;
+    background: rgba(255,255,255,.05);
+    border: 1px solid rgba(255,255,255,.1);
+    border-radius: 12px;
+    text-align: center;
+  }
+  
+  .statNumber {
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--emerald-500);
+  }
+  
+  .statLabel {
+    font-size: 12px;
+    color: var(--muted);
+    margin-top: 4px;
+  }
+  
+  /* Main Content */
+  .mainContent {
+    display: flex;
+    flex-direction: column;
+    gap: 48px;
+  }
+  
+  .section {
+    background: linear-gradient(180deg, rgba(255,255,255,.04), rgba(255,255,255,.02));
+    border: 1px solid rgba(255,255,255,.08);
+    border-radius: 16px;
+    padding: 32px;
+  }
+  
+  .sectionTitle {
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--text);
+    margin: 0 0 24px 0;
+    padding-bottom: 12px;
+    border-bottom: 1px solid rgba(255,255,255,.1);
+  }
+  
+  .twoColumnLayout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+  }
+  
+  @media (max-width: 768px) {
+    .twoColumnLayout {
+      grid-template-columns: 1fr;
+    }
+  }
+  
+  /* Courses */
+  .coursesGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 24px;
+  }
+  
+  .courseCard {
+    background: rgba(255,255,255,.06);
+    border: 1px solid rgba(255,255,255,.1);
+    border-radius: 12px;
+    padding: 20px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  
+  .courseCard:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(0,0,0,.2);
+  }
+  
+  .courseName {
+    font-size: 18px;
+    font-weight: 700;
+    margin: 0 0 16px 0;
+    color: var(--emerald-500);
+  }
+  
+  .courseDetails {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  
+  .courseDetail {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .detailLabel {
+    color: var(--muted);
+    font-size: 14px;
+  }
+  
+  .detailValue {
+    color: var(--text);
+    font-weight: 500;
+  }
+  
+  .price {
+    color: var(--emerald-500);
+    font-weight: 700;
+    font-size: 16px;
+  }
+  
+  /* Tags */
+  .tagList {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  
+  .tag {
+    background: rgba(16,185,129,.15);
+    color: var(--emerald-500);
+    padding: 6px 12px;
+    border-radius: 999px;
+    font-size: 14px;
+    font-weight: 500;
+    border: 1px solid rgba(16,185,129,.3);
+  }
+  
+  /* Facilities */
+  .facilitiesList {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 12px;
+  }
+  
+  .facilityItem {
+    display: flex;
+    align-items: center;
+    padding: 8px 0;
+    color: var(--text);
+    font-size: 14px;
+  }
+  
+  /* Contact */
+  .contactInfo {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  
+  .contactItem {
+    color: var(--text);
+    line-height: 1.5;
+  }
+  
+  .socialLinks {
+    display: flex;
+    gap: 16px;
+    margin-top: 8px;
+  }
+  
+  .socialLinks a {
+    color: var(--emerald-500);
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.2s ease;
+  }
+  
+  .socialLinks a:hover {
+    color: var(--emerald-600);
+  }
+  
+  /* Schedule */
+  .schedule {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  
+  .scheduleItem {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 0;
+    border-bottom: 1px solid rgba(255,255,255,.05);
+  }
+  
+  .nextIntake {
+    margin-top: 16px;
+    padding: 12px;
+    background: rgba(16,185,129,.1);
+    border: 1px solid rgba(16,185,129,.2);
+    border-radius: 8px;
+    color: var(--emerald-500);
+  }
+  
+  /* Rating Breakdown */
+  .ratingBreakdown {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  
+  .ratingItem {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+  
+  .ratingCategory {
+    flex: 0 0 100px;
+    font-weight: 500;
+    color: var(--text);
+    text-transform: capitalize;
+  }
+  
+  .ratingBar {
+    flex: 1;
+    height: 8px;
+    background: rgba(255,255,255,.1);
+    border-radius: 4px;
+    overflow: hidden;
+  }
+  
+  .ratingFill {
+    height: 100%;
+    background: linear-gradient(90deg, var(--emerald-600), var(--emerald-500));
+    transition: width 0.3s ease;
+  }
+  
+  .ratingValue {
+    flex: 0 0 40px;
+    text-align: right;
+    font-weight: 600;
+    color: var(--emerald-500);
+  }
+  
+  /* Testimonials */
+  .testimonials {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 24px;
+  }
+  
+  .testimonial {
+    background: rgba(255,255,255,.06);
+    border: 1px solid rgba(255,255,255,.1);
+    border-radius: 12px;
+    padding: 20px;
+  }
+  
+  .testimonialHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+  }
+  
+  .studentName {
+    font-weight: 600;
+    color: var(--text);
+  }
+  
+  .testimonialRating {
+    font-size: 14px;
+  }
+  
+  .testimonialComment {
+    color: var(--text);
+    line-height: 1.5;
+    margin: 0 0 8px 0;
+    font-style: italic;
+  }
+  
+  .testimonialCourse {
+    color: var(--muted);
+    font-size: 14px;
+  }

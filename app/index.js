@@ -1,14 +1,19 @@
-import Link from 'next/link';
-
 export default function Home() {
   return (
-    <section>
-      <h1>French Language School Finder</h1>
-      <p>Search, compare, and save French language schools by city, courses, and rating.</p>
-      <p>
-        Get started on the <Link href="/search">Search</Link> page or review your{' '}
-        <Link href="/favorites">Favorites</Link>.
-      </p>
-    </section>
+    <main>
+      <section className="hero">
+        <h1>Find Your the best French School</h1>
+        <p>Compare the best French schools in Canada. Simple, reliable, and fast.</p>
+      </section>
+
+      <section className="schools">
+        <h2>Available Schools</h2>
+        <ul>
+          <li>Toronto French Institute - Toronto</li>
+          <li>Montréal Language Center - Montréal</li>
+          <li>Vancouver French Academy - Vancouver</li>
+        </ul>
+      </section>
+    </main>
   );
 }
